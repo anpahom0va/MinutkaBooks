@@ -1,6 +1,23 @@
-# MinutkaBooks · Книжная мастерская
+<div align="center">
+  <img src="./brand-mark.png" width="172" alt="MinutkaBooks — шестерёнка и открытая книга">
+</div>
 
-**Бесплатная настольная бета-версия для независимых авторов.** Версия 1.3.0-beta.1, Windows x64.
+<h1 align="center">MinutkaBooks · Книжная мастерская</h1>
+
+<p align="center"><strong>Вёрстка книги. По своим правилам.</strong><br>
+Бесплатная настольная программа для независимых авторов.</p>
+
+<p align="center">
+  <img src="./brand-badges.png" width="650" alt="Windows x64 · Beta · Бесплатно · PDF / DOCX">
+</p>
+
+<p align="center">
+  <a href="https://github.com/anpahom0va/MinutkaBooks/releases/tag/v1.3.0-beta.1"><img src="./download-button.png" width="260" alt="Скачать MinutkaBooks"></a><br>
+  <a href="https://github.com/anpahom0va/MinutkaBooks/releases/tag/v1.3.0-beta.1">Первая публичная бета: v1.3.0-beta.1</a> · <a href="РУКОВОДСТВО.txt">Руководство</a> · <a href="https://github.com/anpahom0va/MinutkaBooks/issues">Сообщить об ошибке</a>
+</p>
+
+> [!NOTE]
+> Это бета-версия. Работайте с копиями рукописей и проверяйте экспорт.
 
 Я хотела работать с рукописью так же свободно, как с текстом в Word, а иллюстрации и декоративные элементы размещать так же удобно, как в графическом редакторе. Так появилась «Книжная мастерская».
 
