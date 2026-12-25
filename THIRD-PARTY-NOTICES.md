@@ -5,3 +5,5 @@
 - Код проекта использует встроенные API JavaScript, WinForms и .NET Framework. Проект не является продуктом Microsoft либо OpenAI и не заявляет об их поддержке или одобрении.
 
 Права на компоненты принадлежат соответствующим правообладателям. Лицензии поставляются без изменения в составе архива.
+
+- Русские шаблоны переносов TeX, Alexander I. Lebedev (1999–2003), LPPL 1.2 или более поздняя. Неизменённый исходник hyph-ru-original.txt и LPPL-1.3c.txt включены; источник: https://github.com/hyphenation/tex-hyphen/blob/master/hyph-utf8/tex/generic/hyph-utf8/patterns/tex/hyph-ru.tex .
