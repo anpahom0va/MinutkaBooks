@@ -6,6 +6,19 @@
 
 **Бесплатная программа для вёрстки книг и самиздата на Windows.**
 
+<p align="center">
+<a href="https://github.com/anpahom0va/MinutkaBooks/releases"><img src="https://img.shields.io/github/v/release/anpahom0va/MinutkaBooks?include_prereleases&amp;style=for-the-badge&amp;logo=github&amp;logoColor=F4DFB5&amp;label=RELEASE&amp;labelColor=262B2D&amp;color=80633F" alt="Последний публичный релиз"></a>
+<a href="https://github.com/anpahom0va/MinutkaBooks/releases"><img src="https://img.shields.io/github/downloads/anpahom0va/MinutkaBooks/total?style=for-the-badge&amp;label=DOWNLOADS&amp;labelColor=262B2D&amp;color=80633F" alt="Скачивания файлов релизов"></a>
+<a href="https://github.com/anpahom0va/MinutkaBooks/stargazers"><img src="https://img.shields.io/github/stars/anpahom0va/MinutkaBooks?style=for-the-badge&amp;logo=github&amp;logoColor=F4DFB5&amp;label=STARS&amp;labelColor=262B2D&amp;color=80633F" alt="Звёзды GitHub"></a>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/WINDOWS-x64-576266?style=flat-square&amp;labelColor=262B2D" alt="Windows x64">
+<a href="LICENSE.md"><img src="https://img.shields.io/badge/LICENSE-FREE%20TO%20USE-80633F?style=flat-square&amp;labelColor=262B2D" alt="Бесплатно для вёрстки книг"></a>
+<img src="https://img.shields.io/badge/EXPORT-PDF%20%C2%B7%20DOCX%20%C2%B7%20FB2-576266?style=flat-square&amp;labelColor=262B2D" alt="Экспорт PDF, DOCX, FB2">
+<img src="https://img.shields.io/badge/WORKS-OFFLINE-576266?style=flat-square&amp;labelColor=262B2D" alt="Работа без обязательного интернета">
+</p>
+
+
 [![Скачать MinutkaBooks](download-button.png)](https://github.com/anpahom0va/MinutkaBooks/releases/tag/v1.5.0-beta.4)
 
 [Руководство](USER-GUIDE.md) · [Что нового](CHANGELOG.md) · [Обратная связь](https://github.com/anpahom0va/MinutkaBooks/issues)
@@ -19,6 +32,8 @@ Windows x64 · русский интерфейс · PDF / DOCX / FB2 · лока
 MinutkaBooks создана для авторов, которые хотят самостоятельно превратить рукопись в красивую книгу. Импортируйте текст из Word, выберите книжный формат, оформите главы, разместите иллюстрации и проверьте готовые полосы. Всё в одном редакторе.
 
 Без подписки и обязательного подключения к облаку. Можно верстать и коммерческие книги. 
+
+> Счётчик Downloads показывает загрузки опубликованных файлов релизов (в том числе контрольных сумм), а не уникальных пользователей.
 
 > [!NOTE]
 > **Сейчас доступна 1.5.0 Beta 4.** Следующая Beta 7 тестируется: новые колонтитулы, отдельный просмотр книги, история буфера обмена, подсчёт выделенного текста и фиксированный интервал после диалогового тире. Снимки новой версии ниже — предварительный показ. Работайте с копией рукописи.
